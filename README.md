@@ -1,16 +1,24 @@
-## Hi there 👋
+# Welcome, I'm SculptorLux
+<hr>
 
-<!--
-**SculptorLux/SculptorLux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> <p>
+>   <i>
+>     My name is Alexander. I am a developer working on a project that aims to help people overcome addictions with the help of a supportive community.
+>   </i>
+> </p>
 
-Here are some ideas to get you started:
+<hr>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h3 align="left">Languages and Tools:</h3>
+<p align="left">
+    <img src="https://skillicons.dev/icons?i=java,maven,gradle,postgres,mongodb,hibernate,spring,redis,bash" />
+    <img src="https://skillicons.dev/icons?i=docker,aws,grafana,prometheus,kafka,git,postman,linux," />
+</p>
+
+<h3 align="left">Contacts:</h3>
+<p align="left">
+<img align="left" src="https://skillicons.dev/icons?i=gmail"/> 
+    <i> Gmail - alexanisin@gmail.com </i>
+    <br/>
+</p>
+</div>
